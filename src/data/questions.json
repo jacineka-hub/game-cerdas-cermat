@@ -1,0 +1,827 @@
+[
+  {
+    "question": "What is the synonym of 'big'?",
+    "options": ["Tiny", "Huge", "Short", "Weak"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Choose the correct form: He ___ coffee every morning.",
+    "options": ["drink", "drinks", "drinking", "drank"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+  {
+    "question": "What is the plural of 'mouse'?",
+    "options": ["mouses", "mices", "mouse", "mice"],
+    "answer": 3,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+  {
+    "question": "Which word means the opposite of 'cold'?",
+    "options": ["hot", "cool", "ice", "frost"],
+    "answer": 0,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Complete the sentence: I ___ to school yesterday.",
+    "options": ["go", "goes", "went", "going"],
+    "answer": 2,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+  {
+    "question": "Which one is a fruit?",
+    "options": ["Carrot", "Apple", "Potato", "Onion"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Choose the correct article: He bought ___ umbrella.",
+    "options": ["a", "an", "the", "none"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+  {
+    "question": "What is the synonym of 'fast'?",
+    "options": ["Slow", "Quick", "Weak", "Old"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Which one is an animal?",
+    "options": ["Table", "Tiger", "Bottle", "Car"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Choose the correct form: They ___ happy.",
+    "options": ["is", "are", "am", "be"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+
+  {
+    "question": "What is the meaning of 'book'?",
+    "options": ["Something you eat", "Something you read", "Something you wear", "Something you drive"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+  {
+    "question": "The opposite of 'good' is ___",
+    "options": ["Nice", "Bad", "Better", "Great"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Choose the correct preposition: The cat is ___ the table.",
+    "options": ["in", "on", "at", "with"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+  {
+    "question": "Which sentence is correct?",
+    "options": ["He am happy", "They is here", "She is tall", "We is hungry"],
+    "answer": 2,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+  {
+    "question": "Choose the correct form: She ___ a new phone.",
+    "options": ["have", "has", "having", "had"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Which is the synonym of 'smart'?",
+    "options": ["Stupid", "Intelligent", "Lazy", "Slow"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Complete: My brother ___ soccer every weekend.",
+    "options": ["play", "plays", "played", "playing"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Which is a color?",
+    "options": ["Blue", "Run", "Eat", "Chair"],
+    "answer": 0,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "What is the opposite of 'early'?",
+    "options": ["Soon", "Late", "Fast", "Quick"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct form: They ___ dinner now.",
+    "options": ["eat", "eating", "are eating", "eats"],
+    "answer": 2,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Which word means 'happy'?",
+    "options": ["Sad", "Joyful", "Weak", "Wrong"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "The plural of 'foot' is ___",
+    "options": ["foots", "feet", "footes", "feeties"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Which word is a noun?",
+    "options": ["Run", "Apple", "Jump", "Fast"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose: My father ___ a teacher.",
+    "options": ["is", "are", "am", "be"],
+    "answer": 0,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Which is the synonym of 'angry'?",
+    "options": ["Mad", "Glad", "Calm", "Soft"],
+    "answer": 0,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct word: The sky is ___",
+    "options": ["blue", "eat", "strong", "go"],
+    "answer": 0,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Opposite of 'short' is ___",
+    "options": ["Small", "Tall", "Low", "Weak"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct verb: She ___ to music.",
+    "options": ["listen", "listens", "listened", "listening"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "grammar"
+  },
+
+  {
+    "question": "What is the synonym of 'difficult'?",
+    "options": ["Easy", "Hard", "Soft", "Short"],
+    "answer": 1,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Pick the verb:",
+    "options": ["Run", "Blue", "Table", "Happy"],
+    "answer": 0,
+    "difficulty": "easy",
+    "type": "vocabulary"
+  },
+
+
+
+  
+
+  {
+    "question": "Complete: I have lived here ___ 2010.",
+    "options": ["for", "since", "in", "from"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+  {
+    "question": "What is the synonym of 'essential'?",
+    "options": ["Optional", "Important", "Dangerous", "Rare"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct sentence:",
+    "options": [
+      "He don’t like tea.",
+      "She are going home.",
+      "They have finished.",
+      "We was late."
+    ],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "What is the main idea? 'Regular exercise improves health and increases energy.'",
+    "options": [
+      "Exercise is harmful",
+      "Exercise is important for health",
+      "Energy is not important",
+      "Exercise makes you sleepy"
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "reading"
+  },
+
+  {
+    "question": "Meaning of 'participate'?",
+    "options": ["To join", "To avoid", "To destroy", "To finish"],
+    "answer": 0,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct word: The scientist gave an ___ explanation.",
+    "options": ["inform", "informed", "informative", "information"],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Opposite of 'increase'?",
+    "options": ["Raise", "Grow", "Reduce", "Expand"],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "What does 'affordable' mean?",
+    "options": ["Expensive", "Cheap enough to buy", "Dangerous", "Rare"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct form: They ___ the project by tomorrow.",
+    "options": ["finish", "finished", "will finish", "have finished"],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "What is the synonym of 'assist'?",
+    "options": ["Help", "Leave", "Stop", "Ignore"],
+    "answer": 0,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Main idea: 'Rainforests are important because they produce oxygen and support biodiversity.'",
+    "options": [
+      "Rainforests are dangerous",
+      "Rainforests are important to the environment",
+      "Rainforests are useless",
+      "Rainforests cause pollution"
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "reading"
+  },
+
+  {
+    "question": "Choose the correct phrase: I look forward ___ you.",
+    "options": ["see", "to see", "seeing", "to seeing"],
+    "answer": 3,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'determine'?",
+    "options": ["Decide", "Guess", "Hide", "Avoid"],
+    "answer": 0,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Which is a compound noun?",
+    "options": ["Bedroom", "Blue", "Run", "Happy"],
+    "answer": 0,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Opposite of 'complex'?",
+    "options": ["Complicated", "Difficult", "Simple", "Hard"],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct sentence:",
+    "options": [
+      "The informations are helpful.",
+      "The information is helpful.",
+      "The information are helpful.",
+      "The informations is helpful."
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'significant'?",
+    "options": ["Unimportant", "Important", "Dangerous", "Confusing"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Main idea: 'Technology has changed the way we communicate.'",
+    "options": [
+      "Technology is harmful",
+      "Technology improves communication",
+      "Communication is not important",
+      "People avoid technology"
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "reading"
+  },
+
+  {
+    "question": "Which is a correct comparative form?",
+    "options": ["More fast", "Faster", "Fastest", "Fastlier"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Choose the correct verb: She ___ a mistake.",
+    "options": ["make", "makes", "made", "making"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'consume'?",
+    "options": ["Eat or use", "Break", "Hide", "Ignore"],
+    "answer": 0,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct phrase: He is interested ___ music.",
+    "options": ["in", "of", "for", "at"],
+    "answer": 0,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Which word means 'rare'?",
+    "options": ["Common", "Unusual", "Normal", "Regular"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Main idea: 'Plastic waste is harming marine life.'",
+    "options": [
+      "Plastic is safe",
+      "Marine life is unaffected",
+      "Plastic pollution harms sea creatures",
+      "Plastic dissolves in water"
+    ],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "reading"
+  },
+
+  {
+    "question": "Choose the correct tense: They ___ in Jakarta for 5 years.",
+    "options": ["live", "lived", "have lived", "are living"],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'expand'?",
+    "options": ["Shrink", "Grow", "Stop", "Break"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Opposite of 'positive'?",
+    "options": ["Helpful", "Negative", "Friendly", "Kind"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose correct word: This is the ___ movie I have ever seen.",
+    "options": ["most exciting", "more exciting", "exciter", "excited"],
+    "answer": 0,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'avoid'?",
+    "options": ["Face", "Escape", "Ignore", "Stay away from"],
+    "answer": 3,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Choose the correct phrase: She apologized ___ being late.",
+    "options": ["in", "for", "on", "to"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Which word means 'predict'?",
+    "options": ["Tell the future", "Forget", "Hide", "Break"],
+    "answer": 0,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Main idea: 'Too much screen time can affect children's health.'",
+    "options": [
+      "Screens are harmless",
+      "Children never use screens",
+      "Screen time harms children",
+      "Health is not important"
+    ],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "reading"
+  },
+
+  {
+    "question": "Choose correct sentence:",
+    "options": [
+      "He is boring in class.",
+      "He is bored in class.",
+      "He bored in class.",
+      "He boreds in class."
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Choose the correct phrase: She is good ___ drawing.",
+    "options": ["in", "with", "at", "for"],
+    "answer": 2,
+    "difficulty": "medium",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'purchase'?",
+    "options": ["Sell", "Buy", "Break", "Fix"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Which word means 'accurate'?",
+    "options": ["Wrong", "Correct", "Weak", "Late"],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Main idea: 'Eating vegetables brings many health benefits.'",
+    "options": [
+      "Vegetables are unhealthy",
+      "Vegetables are good for health",
+      "People don't need vegetables",
+      "Vegetables cause problems"
+    ],
+    "answer": 1,
+    "difficulty": "medium",
+    "type": "reading"
+  },
+
+
+
+  {
+    "question": "Identify the error: 'Each of the students have arrived.'",
+    "options": ["Each of", "students", "have", "arrived"],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+  {
+    "question": "Meaning of 'inevitable'?",
+    "options": ["Avoidable", "Impossible to avoid", "Easy", "Optional"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Main idea: 'Overpopulation leads to resource shortages and environmental degradation.'",
+    "options": [
+      "Population is decreasing",
+      "Overpopulation harms resources",
+      "Resources are unlimited",
+      "Environment is improving"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+  {
+    "question": "Choose the correct form: Had he known, he ___ differently.",
+    "options": ["will act", "would have acted", "acted", "acts"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+  {
+    "question": "Meaning of 'substantial'?",
+    "options": ["Tiny", "Small", "Large and important", "Weak"],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Identify tone: 'The author's criticism of the policy is harsh and direct.'",
+    "options": ["Neutral", "Critical", "Humorous", "Joyful"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+  {
+    "question": "Which is correct?: If I ___ you, I would reconsider.",
+    "options": ["am", "was", "were", "be"],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+  {
+    "question": "Meaning of 'controversial'?",
+    "options": ["Agreed by all", "Causing disagreement", "Boring", "Unknown"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+  {
+    "question": "Main idea: 'Deforestation threatens biodiversity and accelerates climate change.'",
+    "options": [
+      "Trees grow faster now",
+      "Forests are unimportant",
+      "Deforestation has serious consequences",
+      "Biodiversity is not affected"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+  {
+    "question": "Choose correct conditional: If he had worked harder, he ___ passed.",
+    "options": ["will", "would", "would have", "has"],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'detrimental'?",
+    "options": ["Helpful", "Harmful", "Sunny", "Confusing"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Identify tone: 'The report harshly condemns the corruption within the system.'",
+    "options": ["Positive", "Neutral", "Critical", "Joyful"],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+
+  {
+    "question": "Which sentence is correct?",
+    "options": [
+      "He suggested me to go.",
+      "He suggested that I go.",
+      "He suggested me going.",
+      "He suggested to I go."
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'profound'?",
+    "options": ["Shallow", "Deep and meaningful", "Simple", "Weak"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Main idea: 'The novel explores themes of identity, independence, and personal growth.'",
+    "options": [
+      "The novel is about food",
+      "The novel explores deep themes",
+      "The novel has no theme",
+      "The novel is humorous"
+    ],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+
+  {
+    "question": "Choose: No sooner ___ the bell rang.",
+    "options": ["had he arrived than", "he had arrived that", "had he arrived that", "he arrived when"],
+    "answer": 0,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'ambiguous'?",
+    "options": ["Clear", "Confusing or unclear", "Strong", "Polite"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Identify tone: 'The writer praises the innovation as groundbreaking and inspiring.'",
+    "options": ["Negative", "Critical", "Positive", "Sarcastic"],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+
+  {
+    "question": "Choose the correct tense: By next year, he ___ his degree.",
+    "options": ["finishes", "will have finished", "finished", "has finished"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'meticulous'?",
+    "options": ["Careless", "Very careful", "Lazy", "Fast"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Main idea: 'Artificial intelligence raises ethical concerns about privacy and employment.'",
+    "options": [
+      "AI increases job opportunities only",
+      "AI has no ethical issues",
+      "AI raises important ethical concerns",
+      "Privacy is not affected by AI"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+
+  {
+    "question": "Choose correct form: Hardly ___ the train arrived when it started raining.",
+    "options": ["had", "has", "was", "did"],
+    "answer": 0,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'coherent'?",
+    "options": ["Confusing", "Logical and consistent", "Broken", "Simple"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Identify tone: 'The speaker strongly condemns the irresponsible actions of the officials.'",
+    "options": ["Positive", "Critical", "Neutral", "Humorous"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+
+  {
+    "question": "Choose the correct form: She insisted that he ___ early.",
+    "options": ["comes", "came", "come", "coming"],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'adverse'?",
+    "options": ["Favorable", "Harmful", "Bright", "Helpful"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  },
+
+  {
+    "question": "Main idea: 'Economic inequality continues to widen despite government policies.'",
+    "options": [
+      "Inequality is decreasing",
+      "Policies are fixing inequality",
+      "Inequality is still growing",
+      "People are earning the same"
+    ],
+    "answer": 2,
+    "difficulty": "hard",
+    "type": "reading"
+  },
+
+  {
+    "question": "Choose: The more you practice, the ___ you get.",
+    "options": ["good", "better", "best", "worse"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "grammar"
+  },
+
+  {
+    "question": "Meaning of 'feasible'?",
+    "options": ["Impossible", "Possible", "Dangerous", "Unknown"],
+    "answer": 1,
+    "difficulty": "hard",
+    "type": "vocabulary"
+  }
+]
